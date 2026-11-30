@@ -32,11 +32,9 @@ print(student1.class_year, "\n") #accessing the class variable through the objec
 
 #its good practice to access a class variable through the class name itself rather than the objects. This helps with clarity and readability. 
 
-print(student2.name)
+print(student1.name)
 print(student2.age)
 print(Student.class_year, "\n")
-
-# We can have multiple class variables
 print(Student.num_students, "\n")
 
 #Exercise: Print class year and number of students

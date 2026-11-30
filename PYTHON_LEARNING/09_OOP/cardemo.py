@@ -7,12 +7,15 @@ car2 = Car("BMW", 2024, "Blue", True) #We can reuse the same class above to crea
 car3 = Car("Mercedes Benz", 2025, "Black", True)
 
 print(car1) #this prints the memory address of the car object
-print(car1.model) #this prints one of the attributes - the dot(.) is known as the attribute access operator
+
+# We can print the attributes
+
+print(car1.model) #the dot(.) is known as the attribute access operator
 print(car1.year)
 print(car1.color)
 print(car1.for_sale, "\n")
 
-#car2
+# #car2
 print(car2.model)
 print(car2.year)
 print(car2.color)
@@ -24,7 +27,7 @@ print(car3.year)
 print(car3.color)
 print(car3.for_sale, "\n")
 
-#Acess the methods
+#Call/Acess the methods
 car1.drive()
 car1.stop()
 car2.drive()
@@ -32,7 +35,7 @@ car3.drive()
 car2.stop()
 car3.stop()
 
-#Acess usingf-strings
+# #Acess usingf-strings
 car1.drive()
 car1.stop()
 car2.drive()
