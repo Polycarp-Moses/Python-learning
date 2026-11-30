@@ -2,7 +2,7 @@
 
 # Class variables are shared among all instances(objects) created from a class a class. 
 # While instance variables are defined inside the constructor, class are defined outside the constructor.
-#Example: 
+#Syntax: 
 class car:
     wheels = 4 #class variable
     def __init__(self, model, year):
