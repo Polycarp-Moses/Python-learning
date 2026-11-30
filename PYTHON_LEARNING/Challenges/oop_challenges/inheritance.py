@@ -5,9 +5,8 @@ class Vehicle:
     def start(self):
         print(f"{self.brand} is starting")
     
-vehicle = Vehicle("Toyota")
-
-vehicle.start()
+#vehicle = Vehicle("Toyota")
+#vehicle.start()
 
 class Car(Vehicle):
     def honk(self):
