@@ -1,6 +1,6 @@
 #MULTIPLE AND MULTILEVEL INHERITANCE
 
-#Mulitple inheritance - this is when a child class inherits from more than one parent class. For example: C(A,B) - class C inherits from both A and B. In python, you can have more than one parent.
+#Multiple inheritance - this is when a child class inherits from more than one parent class. For example: C(A,B) - class C inherits from both A and B. In python, you can have more than one parent.
 
 #Multilevel inheritance - inherit from a parent which inherits from another parent. Example: C(b) <- B(A) <- A
 
@@ -35,7 +35,9 @@ fish.hunt()
 fish.flee()
 
 # With multilevel inheritance, a parent can inherit from another parent. 
-    # In the example below, Prey and Predator are parents which also inherit from another parent(Animal); while Rabbit, Hawk and Fish are children which from inherit Prey and Predator, which inturn inherit from Animal. Also, you can use the constructor (def __innit__) you inherit from the parent from all other classes, especially if you are not assigning any attributes or doing any initializations in the children classes. 
+# In the example below, Prey and Predator are parents which also inherit from another parent(Animal) and 
+# Rabbit, Hawk and Fish inherit from Prey and/or Predator.
+# So the children also get everything from Animal, even though they don't write anything themselves.  
 
 class Animal:
 
