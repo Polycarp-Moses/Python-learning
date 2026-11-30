@@ -4,6 +4,10 @@
 
 #Multilevel inheritance - inherit from a parent which inherits from another parent. Example: C(b) <- B(A) <- A
 
+#One-line difference to remember: 
+# -> Multiple: one child, two parents side by side; C(A,B) 
+# -> Multilevel: a chain; grandparent -> parent -> child; C(B), B(A)
+
 #Multiple Inheritance:
 
     # In the example below, Rabbit, Hawk and Fish are going to be children classes while Prey and Predator will be parents. Fish class will inherit from both Prey class and Predatory class
