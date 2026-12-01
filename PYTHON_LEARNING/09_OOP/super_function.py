@@ -16,7 +16,7 @@
 # USE 1: 
 # -> super().__init__() shares the set-up. 
 #   ->reuse the parent's set-up
-#   ->The parent saves the the deails all children share (color, filled).
+#   ->The parent saves the the details all children share (color, filled).
 #   ->The child saves only its own extra details (radius).
 #   ->Without super(), we would repeat color and filled in every child.
 #   ->In Class Circle below: 
