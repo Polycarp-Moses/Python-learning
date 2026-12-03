@@ -7,6 +7,25 @@
 #   1. Inheritance = an object could be treated of    the same way as a parent class
 #   2. "Duck typing" = an object must have necessary attributes/methods.
 
+#MY SIMPLE VERSION:
+# POLYMORPHISM = many forms
+# Different objects respond to the SAME command in their OWN way.
+# e.g. dog.speak() -> Woof! cat.speak() -> Meow
+# Why its useful: I can treat many different objects the same way,for example in a loop, without checking what each one is. 
+# That is, because every object understands the same command, you can handle them all together without checking what each one is:
+
+# animals = [Dog("Scooby", Cat("Garfield"), Mouse("Mickey"))]
+# for animal in animals:
+#       animal.speak()
+
+# The loop above doesn't care which animal it has. It just says "speak" and each one does its own thing. Without polymorphism, you would need an if statement for every animal type. 
+#Two ways to achieve it:
+# 1. Inheritance - a child can be used wherever its parent is expected/an object can be treated as its parent type. (a dog is an Animal, so anywhere the program expects an Animal, a Dog works).
+# 2. Duck typing - Python doesn't check the class, it only checks that the object has the method I need. ("If it quacks like a duck")
+
+# In short: Same command, different behavior depending on the object. 
+
+
 from abc import ABC, abstractmethod
 
 class Shape:
