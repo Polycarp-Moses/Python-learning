@@ -17,7 +17,7 @@ class Engine:
 
 class Wheel:
     def __init__(self, size):
-        self. size = size
+        self.size = size
 
 class Car:
     def __init__(self, make, model, horsepower, wheel_size):
