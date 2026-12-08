@@ -36,7 +36,7 @@ class Student:
     @classmethod
     def get_average_gpa(cls):
       if cls.count == 0:
-          return 0
+          return "Average gpa: 0.00"
       else:
           return f"Average gpa: {cls.total_gpa / cls.count:.2f}"  
 
