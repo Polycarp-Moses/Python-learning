@@ -6,6 +6,11 @@
 # instance methods = best for operations on instances of the class (objects)
 # static methods = best for utility functions that do not need access to class data
 # class methods = best for class-level data or require access to the class itself, such as when we are working with class variables. 
+# How to choose:
+    #Ask what the method needs:
+        # One objects data, so use a normal method with self. (instance method)
+        # The class's shared data, so use a class with method cls. 
+        # Neither, so use a static method. 
 
 class Student:
 
