@@ -3,6 +3,10 @@
 # Take (cls) as the first parameter, which represents the class itself, whereas instance methods take self (self). 
 # Self in instance methods refers to any object created from that class while cls in class methods refers to the class itself, not any object.  
 
+# instance methods = best for operations on instances of the class (objects)
+# static methods = best for utility functions that do not need access to class data
+# class methods = best for class-level data or require access to the class itself, such as when we are working with class variables. 
+
 class Student:
 
     count = 0 #class variable to count how many students we create.
