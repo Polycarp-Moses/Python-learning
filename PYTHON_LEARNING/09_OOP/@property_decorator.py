@@ -63,7 +63,7 @@ class Rectangle:
 rectangle = Rectangle(3, 4)
 
 rectangle.width = 5 #This runs the setter by writing. 
-rectangle.height = -4 #This runs the setter by writing. 
+rectangle.height = -4 
 
 #del rectangle.width # runs the deleter
 #del rectangle.height
