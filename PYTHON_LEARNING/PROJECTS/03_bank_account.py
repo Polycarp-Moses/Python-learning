@@ -48,21 +48,46 @@ class SavingsAccount(Account):
         interest = self.balance *self.interest_rate
         self.balance += interest
 
-savings = SavingsAccount("Anna", 10000, 0.05)
-print(savings.owner)
-print(savings.balance)
-print(savings.interest_rate)
-savings.deposit(500)
-print(savings.balance)
-savings.add_interest()
-print(savings.balance)
-
-print(savings)
-
+# savings = SavingsAccount("Anna", 10000, 0.05)
+# print(savings.owner)
+# print(savings.balance)
+# print(savings.interest_rate)
+# savings.deposit(500)
+# print(savings.balance)
+# savings.add_interest()
+# print(savings.balance)
+# print(savings)
 # account1 = Account("Moses", 25000000)
+# print(account1)
 # print(account1.owner)
 # print(account1.balance)
 # account1.deposit(-500)
 # print(account1.balance)
 # account1.withdraw(500000)
 # print(account1.balance)
+
+account2 = Account("Mercy", 50000)
+
+while True:
+    print("1. Check balance")
+    print("2. Deposit")
+    print("3. Withdraw")
+    print("4. Quit")
+
+    your_choice = input("Enter your choice: ")
+
+    if your_choice == "1":
+        print(f"Your account balance is: {account2.balance}")
+    elif your_choice == "2":
+        deposit = float(input("Enter amount to deposit: "))
+        account2.deposit(deposit)
+        print(f"Your balance is: {account2.balance}")
+    elif your_choice == "3":
+        withdraw = float(input("Enter amount to withdraw: "))
+        account2.withdraw(withdraw)
+        print(f"Your balance is: {account2.balance}")
+    elif your_choice == "4":
+        print("Goodbye!")
+        break
+    else:
+        print("Invalid choice")
