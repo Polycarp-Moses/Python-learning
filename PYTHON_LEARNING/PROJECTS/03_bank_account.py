@@ -63,24 +63,6 @@ class SavingsAccount(Account):
         interest = self.balance *self.interest_rate
         self.balance += interest
 
-# savings = SavingsAccount("Anna", 10000, 0.05)
-# print(savings.owner)
-# print(savings.balance)
-# print(savings.interest_rate)
-# savings.deposit(500)
-# print(savings.balance)
-# savings.add_interest()
-# print(savings.balance)
-# print(savings)
-# account1 = Account("Moses", 25000000)
-# print(account1)
-# print(account1.owner)
-# print(account1.balance)
-# account1.deposit(-500)
-# print(account1.balance)
-# account1.withdraw(500000)
-# print(account1.balance)
-
 account2 = Account("Mercy", 50000)
 
 while True:
