@@ -19,13 +19,16 @@ class Account:
     def __init__(self, owner, balance):
         self.owner = owner
         self.balance = balance
+        self.history = []
     
     def deposit(self,deposit_amount):
+        
         if deposit_amount > 0:
-             self.balance += deposit_amount
+            self.balance += deposit_amount
+            self.history.append(f"Deposited {deposit_amount:,.2f}") 
         else:
-             print("Deposit must be greater than zero")
-           
+            print("Deposit must be greater than zero")
+      
     
     def withdraw(self, withdraw_amount):
         if withdraw_amount <= 0:
@@ -35,10 +38,22 @@ class Account:
             print("Insufficient funds")
         else:
             self.balance -= withdraw_amount
+
+            self.history.append(f"Withdrawn {withdraw_amount:,.2f}") 
             
     def __str__(self):
-        return f"{self.owner}'s account: {self.balance}"
+        return f"{self.owner}'s account: {self.balance:,.2f}"
+    
+    def show_history(self):
+        if not self.history:
+            print("No transactions yet")
+        else: 
+            print("Transaction history:")
 
+            for number, entry in enumerate(self.history, start=1):
+                print(f"{number}. {entry}")
+    
+    
 class SavingsAccount(Account):
     def __init__(self, owner, balance, interest_rate):
         super().__init__(owner, balance)
@@ -72,21 +87,30 @@ while True:
     print("1. Check balance")
     print("2. Deposit")
     print("3. Withdraw")
-    print("4. Quit")
+    print("4. View history")
+    print("5. Quit")
 
     your_choice = input("Enter your choice: ")
 
     if your_choice == "1":
-        print(f"Your account balance is: {account2.balance}")
+        print(f"Your account balance is: {account2.balance:,.2f}")
     elif your_choice == "2":
-        deposit = float(input("Enter amount to deposit: "))
-        account2.deposit(deposit)
-        print(f"Your balance is: {account2.balance}")
+        try:
+            deposit = float(input("Enter amount to deposit: "))
+            account2.deposit(deposit)
+            print(f"Your balance is: {account2.balance:,.2f}")
+        except ValueError:
+            print("Please enter a valid number")
     elif your_choice == "3":
-        withdraw = float(input("Enter amount to withdraw: "))
-        account2.withdraw(withdraw)
-        print(f"Your balance is: {account2.balance}")
+        try:
+            withdraw = float(input("Enter amount to withdraw: "))
+            account2.withdraw(withdraw)
+            print(f"Your balance is: {account2.balance:,.2f}")
+        except ValueError:
+            print("Please enter a valid number")
     elif your_choice == "4":
+        account2.show_history()
+    elif your_choice == "5":
         print("Goodbye!")
         break
     else:
