@@ -1,0 +1,3 @@
+Buy airtime|1|False|Personal
+Finish project|2|True|Work
+Call mum|3|True|Personal
