@@ -3,6 +3,7 @@
 -Started learning python on 28 Sep 2026
 -Course Title: Data with Baraa 
 -Finished the 13-hour Data Python Course: 13 November 2026
+-Completed an Object-Oriented Programming course (BroCodez)
 
 ## PROJECTS
 
