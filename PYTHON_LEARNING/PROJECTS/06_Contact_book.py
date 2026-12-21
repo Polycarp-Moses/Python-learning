@@ -54,7 +54,7 @@ class ContactBook:
     def search_contact(self, name):
         found = False
         for contact in self.contacts:
-            if name.lower() == contact.name.lower():
+            if name.lower() in contact.name.lower():
                 found = True
                 print(f"{contact}")
         if found != True:

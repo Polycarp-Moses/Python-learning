@@ -128,3 +128,31 @@ python 05_to_do_list.py
 - A file stores text, so values like True must be converted back (parts[2] == "True")
 - Calling a method needs brackets, or nothing happens
 - Use the variable you calculated, not a hard-coded value
+
+## 06 - Contact Book
+A command-line contact book that remembers contacts after you close it, by saving to a file.
+
+**Features**
+- Add a contact (name, phone, email)
+- Show all contacts, sorted A to Z with letter headings
+- Search a contact by name (ignores capital letters)
+- Delete a contact
+- Saves to contacts.txt on quit and loads it when the program starts
+- Checks for an empty name, a bad email and a bad phone number
+
+**What I used**
+- Two classes: Contact and ContactBook (the book "has" contacts: composition)
+- sorted() with a lambda to sort by name
+- A found flag, break, and loops
+- Reading and writing files with a | separator
+- A menu with while True, if/elif/else
+
+**How to run**
+python 06_Contact_book.py
+
+**What I learned**
+- A program's list is temporary memory, and a file is permanent memory
+- Save turns objects into text, and load turns text back into objects
+- Phone numbers should stay as text so the leading 0 is not lost
+- Using "or" and "and" correctly in validation
+- Finishing a project mostly on my own
